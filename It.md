@@ -66,7 +66,7 @@ When a user clicks on Sign in with Google, they authenticate with Google. After 
 
 NextAuth then checks whether the user's email already exists in MongoDB. If the user already exists, I use their existing account. If the user is new, I generate a unique username and create a new user record in MongoDB.
 
-After that, I add the user's MongoDB ID and username to the JWT. NextAuth protects the token using my configured secret and stores it in a cookie in the browser.
+After that, I add the user's email to the JWT. NextAuth protects the token using my configured secret and stores it in a cookie in the browser.
 
 Whenever the user makes another request, the browser automatically sends that cookie to the server. NextAuth validates and decrypts the JWT using the secret, allowing my application to retrieve the user's information.
 

@@ -143,47 +143,19 @@ Next.js controls caching through the native `fetch` API. Rendering mode is deter
 
 ### Server Side Rendering (SSR)
 
-Fresh data is fetched on every request. No caching occurs.
-
-```js
-async function Page({ params }) {
-  const res = await fetch(
-    `https://jsonplaceholder.typicode.com/posts/${params.id}`,
-    { cache: "no-store" },
-  );
-  const data = await res.json();
-  return <pre>{JSON.stringify(data)}</pre>;
-}
-```
+Server-Side Rendering (SSR) is a rendering technique in which the HTML of a page is generated on the server for each incoming request. It is useful when a page needs to display fresh, dynamic data.
 
 Use SSR for personalized dashboards or real-time content.
 
 ### Static Site Generation (SSG)
 
-Default behavior. Data is fetched at build time and cached permanently.
-
-```js
-const res = await fetch(
-  `https://jsonplaceholder.typicode.com/posts/${params.id}`,
-);
-const data = await res.json();
-```
+Static Site Generation (SSG) is a rendering technique in which HTML pages are generated at build time and served to users as static files. It provides fast page loading and is useful for pages whose content does not change frequently.
 
 Best for blogs, landing pages, and documentation. Fastest performance.
 
 ### Incremental Static Regeneration (ISR)
 
-Static pages that automatically refresh after a defined interval.
-
-```js
-const res = await fetch(
-  `https://jsonplaceholder.typicode.com/posts/${params.id}`,
-  { next: { revalidate: 10 } },
-);
-const data = await res.json();
-```
-
-Allows updating content without rebuilding the entire site.
+Incremental Static Regeneration (ISR) is a rendering technique in Next.js that allows us to update statically generated pages after the initial build, without rebuilding the entire application. It helps us combine the performance of SSG with regularly updated content.
 
 ## API Routes (Backend in Next.js)
 

@@ -8,7 +8,7 @@ I have completed **two internships**, where I focused on **backend development a
 
 One of my main projects is **PromptVerse**, a full-stack AI prompt-sharing platform. I built it in three versions based on actual usage and feedback. It includes features like **Google authentication, private prompts, Redis caching, Token Bucket rate limiting, and a trending-prompt feature**.
 
-I have also worked on an **Enterprise IT Support Agentic RAG Copilot** using **Python, LangGraph, FastAPI, Pinecone, Groq, and Tavily**. It retrieves information from private company documents, evaluates the evidence, and falls back to external web search when required. I also implemented query rewriting, retry logic, secure document ingestion, and audit logging.
+I have also worked on an **Enterprise IT Support Agentic RAG** using **Python, LangGraph, FastAPI, Pinecone, Groq, and Tavily**. It retrieves information from private company documents, evaluates the evidence, and falls back to external web search when required. I also implemented query rewriting, retry logic, secure document ingestion, and audit logging.
 
 Apart from technical skills, I consider **Communication, teamwork, and continuous learning** to be my strengths. I enjoy understanding how things work internally and applying what I learn by building projects.
 

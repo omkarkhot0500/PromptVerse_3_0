@@ -1,6 +1,6 @@
 # Introduction (me)
 
-Hi, my name is **Omkar Khot**. I have completed my BTech in **Computer Science with a specialization in AI and Machine Learning** from Global Academy of Technology, Bengaluru.
+Hi, my name is **Omkar Khot**. I have completed my BE in **Computer Science with a specialization in AI and Machine Learning** from Global Academy of Technology, Bengaluru.
 
 I’m mainly interested in **full-stack development and AI-based applications**. I have worked with technologies like **Next.js, Node.js, Express.js, Python, MongoDB, and Redis**.
 
@@ -54,8 +54,6 @@ For rate limiting, I used the **Token Bucket algorithm** with Redis to control e
 Additionally, I built a trending feature that displays the top three most-copied prompts based on recent copy activity.
 
 Overall, this project helped me gain practical experience in **full-stack development, authentication, API security, caching, and performance optimization**.
-
-
 
 ## All about Auth
 ## How auth works in this project.

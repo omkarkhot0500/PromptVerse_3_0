@@ -1,6 +1,6 @@
 # Introduction (me)
 
-Hi, my name is **Omkar Khot**. I have completed my BE in **Computer Science with a specialization in AI and Machine Learning** from Global Academy of Technology, Bengaluru.
+Hi, my name is **Omkar Khot**. I have completed my BE in **CSE(AIML)** from Global Academy of Technology, Bengaluru.
 
 I’m mainly interested in **full-stack development and AI-based applications**. I have worked with technologies like **Next.js, Node.js, Express.js, Python, MongoDB, and Redis**.
 
